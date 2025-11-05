@@ -1,0 +1,8 @@
+[package]
+org = "krishniandradi"
+name = "customeronboardingservice"
+version = "0.1.0"
+title = "CustomerOnboardingService"
+
+[build-options]
+sticky = true
