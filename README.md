@@ -1,7 +1,9 @@
 ## Configurations to run with WSO2 Identity Server Webhook
 
 Name: Customer Onboarding Service (or any)
-Endpoint: http://localhost:9090/webhookservice/wso2webhook if WSO2 IS and the service are on the same machine/network — but if this is Asgardeo or any WSO2 IS instance that isn't on your machine, it can't reach localhost, so you'll need a public URL. Since you already have ngrok set up, that's the easy path: ngrok http 9090, then use the forwarding URL it gives you plus the path, e.g. https://<random-id>.ngrok-free.app/webhookservice/wso2webhook.
+
+Endpoint: http://localhost:9090/webhookservice/wso2webhook (if WSO2 IS and the service are on the same machine/network — but if this is Asgardeo or any WSO2 IS instance that isn't on your machine, it can't reach localhost, so you'll need a public URL. Since you already have ngrok set up, that's the easy path: ngrok http 9090, then use the forwarding URL it gives you plus the path, e.g. https://<random-id>.ngrok-free.app/webhookservice/wso2webhook.)
+
 Secret: Whatever value you set for webhookSecret in the service. 
   Right now config.bal defaults to abcd — for anything beyond a quick local test, generate a real random secret and set it both here in the WSO2 console and in the service's Config.toml as:
 
